@@ -1,4 +1,4 @@
 # Learn to Code
 
-[General]
-[JavaScript]
+* [[General|General]]
+* [[JavaScript|JavaScript]]
